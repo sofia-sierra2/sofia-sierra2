@@ -1,27 +1,27 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff8fc7,100:ffd966&height=180&section=header&text=Sof%C3%ADa%20Sierra&fontSize=48&fontColor=4a1031&fontAlignY=36&desc=Product%20%C2%B7%20Data%20%C2%B7%20AI&descSize=18&descAlignY=58" width="100%" alt="Sofía Sierra: Product, Data and AI" />
+<img src="assets/header.svg" width="100%" alt="Sofía Sierra: Product, Data and AI. A pixel girl walks in, waves hi and heads off to her desk below." />
 
-Systems Engineering student at Pontificia Universidad Javeriana · Bogotá, Colombia
+**Systems Engineering student at Pontificia Universidad Javeriana · Bogotá, Colombia**
 
-LinkedIn 
-Email
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sofia-sierra-garzon-23a6973a0)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sofia-sierra@javeriana.edu.co)
 
 </div>
 
-👋 About me
+## 👋 About me
 
 I like sitting between product and code: talking to users, figuring out what's worth building, and then helping build it.
 
 ✨ I'm always eager and down to learn more: a new tool, a new field or a problem I haven't tried yet.
 
-🧭 What I do
+## 🧭 What I do
 
 <div align="center">
   <img src="assets/what-i-do.svg" width="100%" alt="What I do: product, backend and data, right now at MatchIng and Lumni, teaching and support" />
 </div>
 
-🚀 Featured projects
+## 🚀 Featured projects
 
 <sub>Click a card to open the code or the demo.</sub>
 
@@ -36,37 +36,37 @@ I like sitting between product and code: talking to users, figuring out what's w
     <td><img src="assets/card-smartpark.svg" width="410" alt="SmartPark, CMO and product prototype" /></td>
   </tr>
   <tr>
-    <td><a href="https://youtu.be/ufmPU0dUNyw"><img src="assets/card-curiosity.svg" width="410" alt="Curiosity rover in C. Demo" /></a></td>
+    <td><a href="https://youtu.be/ufmPU0dUNyw"><img src="assets/card-curiosity.svg" width="410" alt="Curiosity rover in C++. Demo" /></a></td>
     <td><img src="assets/card-ai.svg" width="410" alt="AI projects in Python" /></td>
   </tr>
 </table>
 </div>
 
-🧩 Skills
+## 🧩 Skills
 
 <div align="center">
   <img src="assets/skills.svg" width="100%" alt="Skills: Scrum, Python, SQL, FastAPI, Docker and more" />
 </div>
 
-🛠️ Tech stack
+## 🛠️ Tech stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,cpp,java,r,fastapi,nextjs,react,supabase,postgres,mysql,sqlite,mongodb,docker,githubactions,gcp,vercel,git,github&perline=9" alt="Python, C, Java, R, FastAPI, Next.js, React, Supabase, PostgreSQL, MySQL, SQLite, MongoDB, Docker, GitHub Actions, Google Cloud, Vercel, Git, GitHub" />
+<img src="https://skillicons.dev/icons?i=py,cpp,java,r,fastapi,nextjs,react,supabase,postgres,mysql,sqlite,mongodb,docker,githubactions,gcp,vercel,git,github&perline=9" alt="Python, C++, Java, R, FastAPI, Next.js, React, Supabase, PostgreSQL, MySQL, SQLite, MongoDB, Docker, GitHub Actions, Google Cloud, Vercel, Git, GitHub" />
 
 </div>
 
-🌎 Languages
+## 🌎 Languages
 
 <div align="center">
 
-Spanish 
-English 
-French
+![Spanish](https://img.shields.io/badge/Spanish-Native-ff8fc7?style=for-the-badge)
+![English](https://img.shields.io/badge/English-C1_·_IELTS_8.0-ffd966?style=for-the-badge&labelColor=555)
+![French](https://img.shields.io/badge/French-B1_·_DELF-ff8fc7?style=for-the-badge)
 
 </div>
 
-📊 GitHub activity
+## 📊 GitHub activity
 
 <div align="center">
 
@@ -75,10 +75,10 @@ French
 
 </div>
 
-🧑‍💻 A day at my desk
+## 🧑‍💻 A day at my desk
+
+<sub>She walked here from the top of the page. Watch her code, fetch a book and study.</sub>
 
 <div align="center">
   <img src="assets/room.svg" width="100%" alt="Pixel-art room: a girl codes, gets up to fetch a book from the shelf, comes back and studies" />
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd966,100:ff8fc7&height=90&section=footer" width="100%" alt="" />
