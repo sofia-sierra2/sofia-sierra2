@@ -70,8 +70,9 @@ I like sitting between product and code: talking to users, figuring out what's w
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.shion.dev/api?username=sofia-sierra2&title_color=db2777&icon_color=eab308&text_color=888888&bg_color=00000000&hide_border=true&show_icons=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=sofia-sierra2&title_color=db2777&icon_color=eab308&text_color=888888&bg_color=00000000&hide_border=true&layout=compact" alt="Top languages" />
+<img src="profile-summary-card-output/radical/3-stats.svg" width="32%" alt="GitHub stats" />
+<img src="profile-summary-card-output/radical/1-repos-per-language.svg" width="32%" alt="Repos per language" />
+<img src="profile-summary-card-output/radical/2-most-commit-language.svg" width="32%" alt="Most used languages" />
 
 </div>
 
