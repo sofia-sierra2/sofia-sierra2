@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 852 274" width="852" height="274" role="img" aria-label="What I do">
+<title>What I do</title><style>
+text{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif}
+.t{font-size:22px;font-weight:700;fill:#fff2f9}
+.tb{font-size:22px;font-weight:700;fill:#4a1031}
+.r{font-size:12.5px;font-weight:600;fill:#4a1031;fill-opacity:.8}
+.d{font-size:13.5px;fill:#d9c3d3}
+.c{font-size:12px;font-weight:600;fill:#ffe9f4}
+.cta{font-size:13px;font-weight:700;fill:#fff}
+.float{animation:float 3s ease-in-out infinite}
+.glow{animation:glow 2.8s ease-in-out infinite}
+.dash{animation:dash 2.5s linear infinite}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.2s ease-in-out infinite}
+.chip{transform-box:fill-box;transform-origin:center;animation:chip 3s ease-in-out infinite}
+.tw{transform-box:fill-box;transform-origin:center;animation:tw 2.4s ease-in-out infinite}
+.shine{animation:shine 4.5s ease-in-out infinite}
+@keyframes glow{0%,100%{opacity:.18}50%{opacity:.6}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes dash{to{stroke-dashoffset:-48}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes chip{0%,100%{transform:translateY(0);opacity:.88}50%{transform:translateY(-2px);opacity:1}}
+@keyframes tw{0%,100%{transform:scale(.4) rotate(0);opacity:.3}50%{transform:scale(1.1) rotate(45deg);opacity:1}}
+@keyframes shine{0%,55%{transform:translateX(-140px) skewX(-20deg)}100%{transform:translateX(520px) skewX(-20deg)}}
+</style><defs>
+<linearGradient id="bgwa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b0f26"/><stop offset="1" stop-color="#2a1636"/></linearGradient>
+<linearGradient id="bdwwa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8fc7"/><stop offset="1" stop-color="#ffb8dc"/></linearGradient>
+<filter id="blwa" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+</defs><defs>
+<linearGradient id="bgwb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b0f26"/><stop offset="1" stop-color="#2a1636"/></linearGradient>
+<linearGradient id="bdwwb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7fe0c0"/><stop offset="1" stop-color="#b6f0dc"/></linearGradient>
+<filter id="blwb" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+</defs><defs>
+<linearGradient id="bgwc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b0f26"/><stop offset="1" stop-color="#2a1636"/></linearGradient>
+<linearGradient id="bdwwc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd966"/><stop offset="1" stop-color="#ffe9a3"/></linearGradient>
+<filter id="blwc" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+</defs><defs>
+<linearGradient id="bgwd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b0f26"/><stop offset="1" stop-color="#2a1636"/></linearGradient>
+<linearGradient id="bdwwd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c4a7ff"/><stop offset="1" stop-color="#ddcdff"/></linearGradient>
+<filter id="blwd" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+</defs><defs><linearGradient id="bdwa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8fc7"/><stop offset="1" stop-color="#ffb8dc"/></linearGradient><linearGradient id="bdwb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7fe0c0"/><stop offset="1" stop-color="#b6f0dc"/></linearGradient><linearGradient id="bdwc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd966"/><stop offset="1" stop-color="#ffe9a3"/></linearGradient><linearGradient id="bdwd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c4a7ff"/><stop offset="1" stop-color="#ddcdff"/></linearGradient></defs><g transform="translate(0,0)"><rect class="glow" style="animation-delay:0.0s" x="0" y="0" width="407" height="118" rx="20" fill="url(#bdwa)" filter="url(#blwa)"/>
+<rect x="0" y="0" width="407" height="118" rx="20" fill="url(#bgwa)"/>
+<rect x="0" y="0" width="407" height="118" rx="20" fill="none" stroke="url(#bdwa)" stroke-width="2" stroke-opacity=".6"/>
+<rect class="dash" x="0" y="0" width="407" height="118" rx="20" fill="none" stroke="url(#bdwa)" stroke-width="3" stroke-dasharray="16 32" stroke-linecap="round"/>
+<circle cx="52" cy="59" r="32" fill="url(#bdwa)"/><circle cx="52" cy="59" r="32" fill="none" stroke="#fff" stroke-width="2" stroke-opacity=".7"/>
+<g class="float" style="animation-delay:0.0s"><text x="52" y="71" text-anchor="middle" style="font-size:30px">🧠</text></g>
+<text x="98" y="40" class="t" style="font-size:18px">Product</text><text x="98" y="64" class="d">Lead teams, run Scrum sprints, prioritize</text><text x="98" y="81" class="d">backlogs and validate ideas with users.</text></g><g transform="translate(421,0)"><rect class="glow" style="animation-delay:0.5s" x="0" y="0" width="407" height="118" rx="20" fill="url(#bdwb)" filter="url(#blwb)"/>
+<rect x="0" y="0" width="407" height="118" rx="20" fill="url(#bgwb)"/>
+<rect x="0" y="0" width="407" height="118" rx="20" fill="none" stroke="url(#bdwb)" stroke-width="2" stroke-opacity=".6"/>
+<rect class="dash" x="0" y="0" width="407" height="118" rx="20" fill="none" stroke="url(#bdwb)" stroke-width="3" stroke-dasharray="16 32" stroke-linecap="round"/>
+<circle cx="52" cy="59" r="32" fill="url(#bdwb)"/><circle cx="52" cy="59" r="32" fill="none" stroke="#fff" stroke-width="2" stroke-opacity=".7"/>
+<g class="float" style="animation-delay:0.4s"><text x="52" y="71" text-anchor="middle" style="font-size:30px">⚙️</text></g>
+<text x="98" y="40" class="t" style="font-size:18px">Backend and data</text><text x="98" y="64" class="d">APIs with Python and FastAPI. Databases</text><text x="98" y="81" class="d">in PostgreSQL and MongoDB.</text></g><g transform="translate(0,132)"><rect class="glow" style="animation-delay:1.0s" x="0" y="0" width="407" height="118" rx="20" fill="url(#bdwc)" filter="url(#blwc)"/>
+<rect x="0" y="0" width="407" height="118" rx="20" fill="url(#bgwc)"/>
+<rect x="0" y="0" width="407" height="118" rx="20" fill="none" stroke="url(#bdwc)" stroke-width="2" stroke-opacity=".6"/>
+<rect class="dash" x="0" y="0" width="407" height="118" rx="20" fill="none" stroke="url(#bdwc)" stroke-width="3" stroke-dasharray="16 32" stroke-linecap="round"/>
+<circle cx="52" cy="59" r="32" fill="url(#bdwc)"/><circle cx="52" cy="59" r="32" fill="none" stroke="#fff" stroke-width="2" stroke-opacity=".7"/>
+<g class="float" style="animation-delay:0.8s"><text x="52" y="71" text-anchor="middle" style="font-size:30px">📍</text></g>
+<text x="98" y="40" class="t" style="font-size:18px">Right now</text><text x="98" y="64" class="d">Project Lead at MatchIng and Technology</text><text x="98" y="81" class="d">Intern at Lumni, working on automating</text><text x="98" y="98" class="d">application calls.</text></g><g transform="translate(421,132)"><rect class="glow" style="animation-delay:1.5s" x="0" y="0" width="407" height="118" rx="20" fill="url(#bdwd)" filter="url(#blwd)"/>
+<rect x="0" y="0" width="407" height="118" rx="20" fill="url(#bgwd)"/>
+<rect x="0" y="0" width="407" height="118" rx="20" fill="none" stroke="url(#bdwd)" stroke-width="2" stroke-opacity=".6"/>
+<rect class="dash" x="0" y="0" width="407" height="118" rx="20" fill="none" stroke="url(#bdwd)" stroke-width="3" stroke-dasharray="16 32" stroke-linecap="round"/>
+<circle cx="52" cy="59" r="32" fill="url(#bdwd)"/><circle cx="52" cy="59" r="32" fill="none" stroke="#fff" stroke-width="2" stroke-opacity=".7"/>
+<g class="float" style="animation-delay:1.2000000000000002s"><text x="52" y="71" text-anchor="middle" style="font-size:30px">🎓</text></g>
+<text x="98" y="40" class="t" style="font-size:18px">Teaching and support</text><text x="98" y="64" class="d">Academic monitor for Introduction to</text><text x="98" y="81" class="d">Programming and administrative monitor</text><text x="98" y="98" class="d">for the programming section.</text></g></svg>
